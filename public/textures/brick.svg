@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64">
+  <rect width="128" height="64" fill="#8B7355"/>
+  <!-- Row 1 -->
+  <rect x="1" y="1" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.6"/>
+  <rect x="33" y="1" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <rect x="65" y="1" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.5"/>
+  <rect x="97" y="1" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <!-- Row 2 offset -->
+  <rect x="-15" y="17" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.5"/>
+  <rect x="17" y="17" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.6"/>
+  <rect x="49" y="17" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.55"/>
+  <rect x="81" y="17" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.5"/>
+  <rect x="113" y="17" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <!-- Row 3 -->
+  <rect x="1" y="33" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.55"/>
+  <rect x="33" y="33" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <rect x="65" y="33" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.6"/>
+  <rect x="97" y="33" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.5"/>
+  <!-- Row 4 offset -->
+  <rect x="-15" y="49" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <rect x="17" y="49" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.5"/>
+  <rect x="49" y="49" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.6"/>
+  <rect x="81" y="49" width="30" height="14" rx="1" fill="#9B7B5B" opacity="0.55"/>
+  <rect x="113" y="49" width="30" height="14" rx="1" fill="#8B6B4B" opacity="0.5"/>
+</svg>
